@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <span class="text-xl font-bold text-blue-600">我的主页</span>
+                <div class="space-x-4">
+                    <a href="#about" class="hover:text-blue-500">关于</a>
+                    <a href="#projects" class="hover:text-blue-500">项目</a>
+                    <a href="#contact" class="hover:text-blue-500">联系</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区 (Hero Section) -->
+    <header class="bg-blue-600 py-20 text-white text-center">
+        <h1 class="text-4xl md:text-6xl font-bold">你好，我是 [你的名字]</h1>
+        <p class="mt-4 text-xl text-blue-100">一名热爱技术的开发者 / 学习者</p>
+    </header>
+
+    <!-- 关于我 -->
+    <section id="about" class="py-16 max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl font-bold border-b-4 border-blue-500 inline-block mb-8">关于我</h2>
+        <p class="text-lg leading-relaxed">
+            这里是你的自我介绍。你可以写写你的兴趣爱好、擅长的技能或者你正在学习的内容。
+            这个网页使用了 Tailwind CSS 框架，所以你不需要写额外的 CSS 文件。
+        </p>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-10 text-center">我的项目</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 项目卡片 1 -->
+                <div class="border rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">项目名称 A</h3>
+                        <p class="text-gray-600 mb-4">简单描述一下这个项目的功能和亮点。</p>
+                        <a href="#" class="text-blue-500 font-semibold">查看更多 →</a>
+                    </div>
+                </div>
+                <!-- 项目卡片 2 -->
+                <div class="border rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">项目名称 B</h3>
+                        <p class="text-gray-600 mb-4">另一个精彩的项目展示，吸引访客的注意。</p>
+                        <a href="#" class="text-blue-500 font-semibold">查看更多 →</a>
+                    </div>
+                </div>
+                <!-- 项目卡片 3 -->
+                <div class="border rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">项目名称 C</h3>
+                        <p class="text-gray-600 mb-4">说明你在这个项目中扮演的角色和使用的技术。</p>
+                        <a href="#" class="text-blue-500 font-semibold">查看更多 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="py-16 text-center">
+        <h2 class="text-3xl font-bold mb-6">保持联系</h2>
+        <p class="mb-8">如果你有任何问题或合作意向，欢迎通过邮件联系我。</p>
+        <a href="mailto:your@email.com" class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition">
+            发送邮件
+        </a>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-gray-400 py-8 text-center">
+        <p>© 2024 [你的名字]. 使用 GitHub Pages 托管</p>
+    </footer>
+
+</body>
+</html>
